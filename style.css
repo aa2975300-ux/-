@@ -1,0 +1,101 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+    --primary-color: #8B4545;
+    --secondary-color: #A85C5C;
+    --text-dark: #4A4A4A;
+    --bg-light: #F5F0ED;
+    --white: #FFFFFF;
+}
+body { font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; color: var(--text-dark); line-height: 1.6; }
+header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+.header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+/* LOGO 尺寸設定 */
+.logo { max-height: 70px; width: auto; }
+nav { display: flex; gap: 2rem; }
+nav a { color: var(--primary-color); text-decoration: none; font-weight: 500; transition: color 0.3s; font-size: 1.1rem; }
+nav a:hover { color: var(--secondary-color); }
+.menu-toggle { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+.menu-toggle span { width: 25px; height: 3px; background: var(--primary-color); }
+.banner { 
+    margin-top: 92px; 
+    height: 600px; 
+    background: linear-gradient(rgba(139, 69, 69, 0.3), rgba(139, 69, 69, 0.3)), 
+                url(images/Ice-cream.jpg) center/cover; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    color: var(--white); 
+}
+.banner-content h1 { font-size: 3.5rem; margin-bottom: 1rem; letter-spacing: 0.5rem; font-weight: 300; }
+.banner-content p { font-size: 1.3rem; margin-bottom: 2rem; letter-spacing: 0.2rem; }
+.cta-button { background: var(--white); color: var(--primary-color); padding: 1rem 2.5rem; border: 2px solid var(--white); cursor: pointer; font-size: 1.1rem; text-decoration: none; display: inline-block; transition: all 0.3s; }
+.cta-button:hover { background: transparent; color: var(--white); }
+section { padding: 5rem 2rem; }
+.container { max-width: 1200px; margin: 0 auto; }
+.section-title { text-align: center; font-size: 2.5rem; color: var(--primary-color); margin-bottom: 3rem; letter-spacing: 0.3rem; font-weight: 400; }
+#flavors { background: var(--bg-light); }
+.flavor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+.flavor-card { background: var(--white); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s; cursor: pointer; }
+.flavor-card:hover { transform: translateY(-10px); }
+.flavor-image { width: 100%; height: 200px; object-fit: cover; }
+.flavor-info { padding: 1.5rem; }
+.flavor-info h3 { color: var(--primary-color); font-size: 1.3rem; margin-bottom: 0.5rem; }
+.flavor-info p { color: var(--text-dark); line-height: 1.8; font-size: 0.95rem; }
+.product-section { max-width: 800px; margin: 0 auto; }
+.product-card { background: var(--bg-light); overflow: hidden; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+.product-image { width: 100%; height: 400px; object-fit: cover; }
+.product-info { padding: 3rem; }
+.product-info h3 { color: var(--primary-color); font-size: 2rem; margin-bottom: 1.5rem; }
+.product-info p { margin-bottom: 1rem; line-height: 2; font-size: 1.05rem; }
+.price-section { display: flex; gap: 2rem; margin: 2rem 0; flex-wrap: wrap; }
+.price-item { flex: 1; min-width: 200px; background: var(--white); padding: 1.5rem; border-radius: 8px; text-align: center; }
+.price-item h4 { color: var(--primary-color); font-size: 1.3rem; margin-bottom: 0.5rem; }
+.price-item .price { font-size: 2rem; color: var(--secondary-color); font-weight: 600; }
+.product-info .note { background: var(--white); padding: 1.5rem; border-radius: 8px; margin-top: 2rem; font-size: 0.95rem; line-height: 1.8; }
+.product-info .note h4 { color: var(--primary-color); margin-bottom: 1rem; }
+footer { background: var(--primary-color); color: var(--white); padding: 3rem 2rem 1.5rem; }
+.footer-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+.footer-section h3 { margin-bottom: 1rem; font-size: 1.3rem; }
+.footer-section p { color: rgba(255,255,255,0.9); margin-bottom: 0.5rem; }
+.copyright { text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.8); }
+.flavor-detail { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); z-index: 2000; overflow-y: auto; }
+.flavor-detail.active { display: block; animation: fadeIn 0.3s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.detail-content { max-width: 900px; margin: 3rem auto; background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.5); position: relative; }
+.close-btn { position: absolute; top: 1.5rem; right: 1.5rem; background: var(--white); color: var(--primary-color); width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; cursor: pointer; z-index: 10; box-shadow: 0 3px 10px rgba(0,0,0,0.3); transition: all 0.3s; border: none; }
+.close-btn:hover { background: var(--primary-color); color: var(--white); transform: rotate(90deg); }
+.detail-hero { width: 100%; height: 400px; object-fit: cover; }
+.detail-body { padding: 3rem; }
+.flavor-title { font-size: 2.3rem; color: var(--primary-color); margin-bottom: 0.8rem; text-align: center; letter-spacing: 0.1rem; }
+.flavor-subtitle { font-size: 1.1rem; color: var(--secondary-color); text-align: center; margin-bottom: 2rem; font-style: italic; }
+.divider { width: 80px; height: 3px; background: var(--secondary-color); margin: 1.5rem auto; }
+.description { font-size: 1.05rem; line-height: 1.9; margin-bottom: 2rem; text-align: justify; }
+.highlight-box { background: var(--bg-light); padding: 1.8rem; border-radius: 10px; margin: 1.5rem 0; border-left: 4px solid var(--primary-color); }
+.highlight-box h3 { color: var(--primary-color); font-size: 1.3rem; margin-bottom: 0.8rem; }
+.highlight-box p { font-size: 1rem; line-height: 1.8; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
+.feature-item { text-align: center; padding: 1.3rem; background: var(--bg-light); border-radius: 10px; transition: transform 0.3s; }
+.feature-item:hover { transform: translateY(-5px); }
+.feature-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+.feature-title { color: var(--primary-color); font-weight: 600; margin-bottom: 0.3rem; font-size: 0.95rem; }
+.feature-item p { font-size: 0.85rem; }
+.price-info { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: var(--white); padding: 1.8rem; border-radius: 10px; text-align: center; margin: 1.5rem 0; }
+.price-info h3 { font-size: 1.3rem; margin-bottom: 0.8rem; }
+.price-value { font-size: 2.2rem; font-weight: 700; margin: 0.8rem 0; }
+.price-note { font-size: 0.9rem; opacity: 0.95; line-height: 1.6; }
+@media (max-width: 768px) {
+    .menu-toggle { display: flex; }
+    nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--white); flex-direction: column; padding: 1rem 2rem; box-shadow: 0 5px 10px rgba(0,0,0,0.1); display: none; }
+    nav.active { display: flex; }
+    .banner-content h1 { font-size: 2rem; }
+    .banner-content p { font-size: 1rem; }
+    .section-title { font-size: 2rem; }
+    .flavor-grid { grid-template-columns: 1fr; }
+    .price-section { flex-direction: column; }
+    .detail-content { margin: 1rem; }
+    .detail-body { padding: 2rem 1.5rem; }
+    .flavor-title { font-size: 1.8rem; }
+    .detail-hero { height: 250px; }
+    .features { grid-template-columns: 1fr; }
+}

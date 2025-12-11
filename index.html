@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山風藍 - 義式冰淇淋</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src= "images/logo.png" alt="山風藍 Logo" class="logo">
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <nav id="mainNav">
+                <a href="#about">關於我們</a>
+                <a href="#flavors">口味介紹</a>
+                <a href="#products">特色商品</a>
+                <a href="#contact">聯絡我們</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="banner-content">
+            <h1>Gelato Artigianale</h1>
+            <p>享受於冰淇淋的生活，追求精湛工藝的過程，喜歡看著客人們的微笑，美好的一天：）</p>
+            <a href="#flavors" class="cta-button">探索更多</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">關於山風藍</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; font-size: 1.1rem; line-height: 2;">
+                <p>山風藍遠赴義大利著名的冰淇淋大學,學習當地百年工藝的手工冰淇淋,傳承工匠的精神。遵循傳統,冰淇淋基底經過十數小時的醞釀,風味得到充分的釋放。拒絕工業添加物,是作為冰淇淋工匠引以為責的事。</p>
+                <p style="margin-top: 1.5rem;">特別選用在地食材,走訪福興牧場,認識社頭芭樂小農、大村葡萄奶奶、養蜂達人,經由山風藍巧手將這些看似平凡卻新鮮、天然的食材變化成鹿港創意特色美食。在探求口味上的本質,始終保有最原始的風味,札實且細緻綿密的口感。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="flavors">
+        <div class="container">
+            <h2 class="section-title">推薦口味</h2>
+            <p style="text-align: center; margin-bottom: 2rem; color: var(--secondary-color); font-size: 1.1rem;">點擊口味查看詳細介紹與價格</p>
+            <div class="flavor-grid">
+                <div class="flavor-card" onclick="showFlavor('durian-musang')">
+                    <img src="images/20.jpg" alt="馬來西亞貓山王榴槤" class="flavor-image">
+                    <div class="flavor-info"><h3>馬來西亞貓山王榴槤</h3><p>頂級貓山王榴槤,果肉飽滿香濃,口感綿密細緻...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('durian-golden')">
+                    <img src="images/22.jpg" alt="泰國金枕頭榴槤" class="flavor-image">
+                    <div class="flavor-info"><h3>泰國金枕頭榴槤</h3><p>泰國金枕頭榴槤製作,香氣濃郁卻不過分刺激...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('pistachio')">
+                    <img src="images/15.jpg" alt="西西里開心果DOP" class="flavor-image">
+                    <div class="flavor-info"><h3>西西里開心果DOP</h3><p>義式冰淇淋經典代表,從生果自己烘烤打成醬...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('brown-sugar')">
+                    <img src="images/14.jpg" alt="冠軍黑糖鹽之花" class="flavor-image">
+                    <div class="flavor-info"><h3>冠軍 — 黑糖鹽之花</h3><p>台灣柴燒黑糖結合鹽之花,上海國際手工冰淇淋大師賽分區冠軍...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('mango')">
+                    <img src="images/21.jpg" alt="愛文芒果雪酪" class="flavor-image">
+                    <div class="flavor-info"><h3>愛文芒果雪酪</h3><p>台南愛文芒果,保留果肉最原始的香甜滋味...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('milk')">
+                    <img src="images/25.jpg" alt="小農生乳" class="flavor-image">
+                    <div class="flavor-info"><h3>小農生乳</h3><p>彰化福興牧場生乳每天產地直送,奶香濃醇十足...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('purple-rice')">
+                    <img src="images/24.jpg" alt="濁水溪紫米" class="flavor-image">
+                    <div class="flavor-info"><h3>濁水溪紫米</h3><p>濁水溪優質紫米,香Q綿密,帶有天然穀物香氣...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('lychee')">
+                    <img src="images/28.jpg" alt="玉荷包" class="flavor-image">
+                    <div class="flavor-info"><h3>玉荷包</h3><p>高雄大樹玉荷包荔枝,果肉飽滿多汁...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('chocolate')">
+                    <img src="images/17.jpg" alt="莊園巧克力" class="flavor-image">
+                    <div class="flavor-info"><h3>莊園巧克力</h3><p>100%莊園巧克力,口感滑順濃郁,可可風味層次豐富...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('vanilla')">
+                    <img src="images/19.jpg" alt="馬達加斯加香草" class="flavor-image">
+                    <div class="flavor-info"><h3>馬達加斯加香草</h3><p>波旁香草莢,能清晰看見香草籽的純淨風味...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('oreo')">
+                    <img src="images/04.jpg" alt="OREO" class="flavor-image">
+                    <div class="flavor-info"><h3>ＯＲＥＯ</h3><p>經典OREO餅乾與義式冰淇淋完美結合,口感豐富有層次...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('yakult')">
+                    <img src="images/26.jpg" alt="多多" class="flavor-image">
+                    <div class="flavor-info"><h3>多多</h3><p>養樂多風味,酸甜清爽喚起童年記憶...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('guava')">
+                    <img src="images/23.jpg" alt="洛神芭樂" class="flavor-image">
+                    <div class="flavor-info"><h3>洛神芭樂</h3><p>社頭芭樂搭配洛神花的酸甜滋味,清新爽口充滿台灣特色...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('peanut')">
+                    <img src="images/12.jpg" alt="海鹽花生" class="flavor-image">
+                    <div class="flavor-info"><h3>海鹽花生</h3><p>台灣花生搭配海鹽提味,鹹香甜美的滋味層次豐富...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('oolong')">
+                    <img src="images/27.jpg" alt="高山烏龍" class="flavor-image">
+                    <div class="flavor-info"><h3>高山烏龍</h3><p>台灣高山烏龍茶,茶香清雅不苦澀,展現東方茶韻...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('passion-fruit')">
+                    <img src="images/13.jpg" alt="埔里百香果" class="flavor-image">
+                    <div class="flavor-info"><h3>埔里百香果</h3><p>新鮮埔里百香果費工去籽製作,酸甜滋味及果香紮實綿滑...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('matcha')">
+                    <img src="images/10.jpg" alt="小山園抹茶" class="flavor-image">
+                    <div class="flavor-info"><h3>小山園抹茶</h3><p>日本京都小山園頂級抹茶,茶香濃郁回甘,展現極致美味...</p></div>
+                </div>
+                <div class="flavor-card" onclick="showFlavor('tiramisu')">
+                    <img src="images/16.jpg" alt="提拉米蘇" class="flavor-image">
+                    <div class="flavor-info"><h3>提拉米蘇</h3><p>經典義式甜點化身冰淇淋,馬斯卡彭起司搭配咖啡與可可...</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title">特色商品</h2>
+            <div class="product-section">
+                <div class="product-card">
+                    <img src="images/29.jpg" alt="義式冰淇淋蛋糕" class="product-image">
+                    <div class="product-info">
+                        <h3>義式冰淇淋蛋糕</h3>
+                        <p>山風藍的義式冰淇淋蛋糕主體全部使用所選口味的冰淇淋製作,不含海綿蛋糕、奶油花、玩具。上層冰淇淋球為隨機綜合口味,讓您一次品嚐多種美味。</p>
+                        <div class="price-section">
+                            <div class="price-item"><h4>6吋蛋糕</h4><p class="price">NT$ 950</p><p style="font-size: 0.9rem; margin-top: 0.5rem;">一大八小球</p></div>
+                            <div class="price-item"><h4>8吋蛋糕</h4><p class="price">NT$ 1,430</p><p style="font-size: 0.9rem; margin-top: 0.5rem;">七大球</p></div>
+                        </div>
+                        <div class="note">
+                            <h4>注意事項</h4>
+                            <p>＊ 6吋附餐盤組(5盤5叉),8吋附餐盤組(10盤10叉)、愛心蠟燭1支</p>
+                            <p>＊ 收貨後必須立即把蛋糕從包裝取出並放進冷凍櫃保存,建議冷凍2小時後再享用</p>
+                            <p>＊ 上層冰淇淋球為隨機綜合口味,如對特殊食材過敏,請務必事先備註或聯繫客服</p>
+                            <p>＊ 建議使用菜刀切割</p>
+                            <p>＊ 宅配母親節蛋糕、父親節蛋糕建議提前1個月訂購</p>
+                            <p>＊ 山風藍不負責運輸過程的疏失,融化風險由客人承擔,請慎重考慮</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>聯絡資訊</h3>
+                <p>📍 彰化縣鹿港鎮復興路347號(總店)</p>
+                <p>📍 彰化縣鹿港鎮中山路426-1號(興業花生店)</p>
+                <p>📞 電話: 04-7786882</p>
+                <p>✉️ Email: info@mountaininblue.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>營業時間</h3>
+                <p>週二至週日、國定假日</p>
+                <p>12:00 - 20:30</p>
+                <p>週一公休</p>
+            </div>
+            <div class="footer-section">
+                <h3>關於山風藍</h3>
+                <p>⭐ 民國112年國宴指定冰淇淋</p>
+                <p>⭐ 2019上海國際手工冰淇淋大師賽華南區冠軍</p>
+                <p>⭐ 2024義大利Sherbeth國際冰淇淋大賽首獎</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 山風藍義式冰淇淋 Gelato Artigianale. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="flavorDetail" class="flavor-detail">
+        <div class="detail-content">
+            <button class="close-btn" onclick="closeFlavor()">&times;</button>
+            <img id="detailImage" class="detail-hero" src="" alt="">
+            <div class="detail-body">
+                <h1 id="detailTitle" class="flavor-title"></h1>
+                <p id="detailSubtitle" class="flavor-subtitle"></p>
+                <div class="divider"></div>
+                <p id="detailDescription" class="description"></p>
+                <div class="highlight-box">
+                    <h3>🌟 冠軍工藝・手工製作</h3>
+                    <p id="detailCraft"></p>
+                </div>
+                <div class="features">
+                    <div class="feature-item"><div class="feature-icon">👑</div><div class="feature-title">頂級食材</div><p id="feature1"></p></div>
+                    <div class="feature-item"><div class="feature-icon">🎨</div><div class="feature-title">手工製作</div><p>每日新鮮小批量生產</p></div>
+                    <div class="feature-item"><div class="feature-icon">🍦</div><div class="feature-title">義式經典</div><p>遵循義大利百年工藝</p></div>
+                    <div class="feature-item"><div class="feature-icon">🌿</div><div class="feature-title">天然純淨</div><p>無工業添加物</p></div>
+                </div>
+                <div id="detailPrice" class="price-info">
+                    <h3>今日特價</h3>
+                    <p class="price-value"></p>
+                    <p class="price-note">依每日庫存調整,請以現場價格為主</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
